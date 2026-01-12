@@ -1,0 +1,24 @@
+{% extends "home.html" %}
+
+{% block content %}
+    <div class="content">
+        <h2>Student Master View</h2>
+        <table>
+            <tr>
+                <th>Student Name</th>
+                <th>Registration Number</th>
+                <th>Course</th>
+            </tr>
+            {% for student in students %}
+            <tr>
+                <td>{{ student.student_name }}</td>
+                <td>{{ student.registration_number }}</td>
+                <td>{{ student.course }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <a href="{% url 'home' %}">
+            <input type="button" value="HOME PAGE">
+        </a>
+    </div>
+{% endblock %}
